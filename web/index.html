@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <base href="$FLUTTER_BASE_HREF">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vatsal Navdiwala - Flutter Developer portfolio. Building beautiful, scalable & high performance mobile experiences with Flutter, Firebase, and modern technologies.">
+  <meta name="keywords" content="Flutter Developer, Mobile Engineer, Firebase Expert, Dart, Cross Platform, Vatsal Navdiwala, Surat, Gujarat">
+  <meta name="author" content="Vatsal Shaileshkumar Navdiwala">
+  <meta name="theme-color" content="#FFFFFF">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Vatsal Navdiwala | Flutter Developer">
+  <meta property="og:description" content="Building Beautiful, Scalable & High Performance Mobile Experiences">
+  <meta property="og:type" content="website">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Vatsal Navdiwala | Flutter Developer">
+  <meta name="twitter:description" content="Flutter Developer with 1.5+ years experience building production mobile apps">
+
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Vatsal Navdiwala">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>Vatsal Navdiwala | Flutter Developer</title>
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://assets2.lottiefiles.com">
+
+  <style>
+    body {
+      margin: 0;
+      background-color: #FFFFFF;
+      overflow: hidden;
+    }
+    .loading {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: #FFFFFF;
+      color: #0EA5E9;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    flutter-view {
+      opacity: 0;
+      transition: opacity 0.5s ease;
+    }
+    flutter-view.loaded {
+      opacity: 1;
+    }
+  </style>
+</head>
+<body>
+  <div id="loading" class="loading">
+    <p>Loading Portfolio...</p>
+  </div>
+  <script>
+    window.addEventListener('flutter-first-frame', function() {
+      var loading = document.getElementById('loading');
+      if (loading) loading.remove();
+      var view = document.querySelector('flutter-view');
+      if (view) view.classList.add('loaded');
+    });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>
